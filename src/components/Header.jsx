@@ -1,0 +1,19 @@
+
+const Header = () => {
+    return (
+        <div>
+            <img src="/img/books.png" alt="Books Logo" style={{ width: '90px', height: 'auto' }} />
+            <h1>Book Inventory</h1>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary mb-3">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Book</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    );
+};
+
+export default Header;
